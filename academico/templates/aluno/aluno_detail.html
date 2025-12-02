@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Cursos Que o Aluno Está Matriculado</title>
+</head>
+<body>
+    <h1>Lista de Cursos Que o Aluno Está Matriculado</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nome do Curso</th>
+                <th>Carga Horária</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for matricula in matriculas  %}
+                <tr>
+                    <td>{{ matricula.curso.id }}</td>
+                    <td>{{ matricula.curso.nome }}</td>
+                    <td>{{ matricula.curso.carga_horaria }} horas</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>
